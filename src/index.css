@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&display=swap');
+
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+.font-cormorant {
+  font-family: 'Cormorant SC', serif;
+}
+
+.font-greavibes{
+  font-family: "Great Vibes", cursive;
+}
+
+.font-cinzel{
+  font-family: "Cinzel", serif;
+}
+
+.font-sans{
+  font-family: "DM Sans", sans-serif;
+}
+
+.font-serif{
+  font-family: "DM Serif Display", serif;
+}
+
+
+
+
+body {
+    background-color: #1E1E1E;
+    color: white;
+    width: 100%;
+    scroll-behavior: smooth;
+    
+    
+
+}
